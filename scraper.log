@@ -1,0 +1,20 @@
+2025-10-26 15:28:26,524 - INFO - Loaded 3 rows from companies.xlsx
+2025-10-26 15:28:26,529 - INFO - Using column 'Company Name' as company names
+2025-10-26 15:28:26,530 - INFO - Processing 2 companies starting from row 0
+2025-10-26 15:28:26,531 - DEBUG - Using proactor: IocpProactor
+2025-10-26 15:28:32,424 - INFO - Playwright initialized successfully
+2025-10-26 15:28:32,616 - INFO - Processing (1/3): Google
+2025-10-26 15:28:32,624 - DEBUG - Starting new HTTPS connection (1): google.com:443
+2025-10-26 15:28:35,888 - DEBUG - https://google.com:443 "GET / HTTP/1.1" 301 220
+2025-10-26 15:28:35,892 - DEBUG - Starting new HTTPS connection (1): www.google.com:443
+2025-10-26 15:28:39,273 - DEBUG - https://www.google.com:443 "GET / HTTP/1.1" 200 None
+2025-10-26 15:28:39,560 - INFO - Found website for Google: https://google.com
+2025-10-26 15:28:51,418 - INFO - Processing (2/3): Microsoft
+2025-10-26 15:28:51,422 - DEBUG - Starting new HTTPS connection (1): microsoft.com:443
+2025-10-26 15:28:52,795 - DEBUG - https://microsoft.com:443 "GET / HTTP/1.1" 301 0
+2025-10-26 15:28:52,800 - DEBUG - Starting new HTTPS connection (1): www.microsoft.com:443
+2025-10-26 15:28:54,049 - DEBUG - https://www.microsoft.com:443 "GET / HTTP/1.1" 200 12623
+2025-10-26 15:28:54,053 - INFO - Found website for Microsoft: https://microsoft.com
+2025-10-26 15:29:03,819 - INFO - Found careers link: https://www.microsoft.com/en-in/microsoft-teams/group-chat-software
+2025-10-26 15:29:12,444 - INFO - Results saved to results.xlsx
+2025-10-26 15:29:12,445 - INFO - Processed 2 companies successfully
